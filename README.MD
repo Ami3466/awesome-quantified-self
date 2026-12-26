@@ -171,6 +171,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 - [Pillow](https://neybox.com/pillow/) - Track your sleep from your Apple Watch or iPhone (iOS). 
 - [CPAP Clarity](https://cpapclarity.com) - Analyzes CPAP and sleep data in your browser and explains it in plain language, with no upload and no account (Web).
 - [AirwayLab](https://github.com/airwaylab-app/airwaylab) - Browser-based PAP therapy analysis with flow limitation scoring and an oximetry pipeline. All processing runs locally (Web).
+- [GroggyBye](https://ami3466.github.io/groggybye/) - Alarm that reads live heart rate from a WHOOP, Garmin or Bluetooth strap and rings in light sleep, with a sleep chart each morning. Free, no account (iOS).
 
 ### Tally
 
